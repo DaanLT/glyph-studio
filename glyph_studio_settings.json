@@ -4,7 +4,7 @@
     "font_size": 64,
     "cell_w": 52,
     "cell_h": 70,
-    "spacing": 13,
+    "spacing": 8,
     "columns": 8,
     "chars": "0123456789-.:\u00b0%",
     "color": "#FFFFFF",
@@ -19,98 +19,5 @@
     "naming_mode": "Safe names",
     "name_prefix": ""
   },
-  "presets": [
-    {
-      "name": "Cyan 14x20 24 text",
-      "settings": {
-        "font_path": "C:\\Windows\\Fonts\\DejaVuSansMono.ttf",
-        "font_size": 24,
-        "cell_w": 14,
-        "cell_h": 20,
-        "spacing": 0,
-        "columns": 8,
-        "chars": "TEMP H:",
-        "color": "#07FFFD",
-        "bg_color": "#252525",
-        "transparent_preview": false,
-        "align_x": "Center",
-        "align_y": "Center",
-        "baseline_align": true,
-        "bake_bg": false,
-        "border_style": "Dashed",
-        "smooth_preview": false,
-        "naming_mode": "Safe names",
-        "name_prefix": ""
-      }
-    },
-    {
-      "name": "White numbers 14x20 24",
-      "settings": {
-        "font_path": "C:\\Windows\\Fonts\\DejaVuSansMono.ttf",
-        "font_size": 24,
-        "cell_w": 14,
-        "cell_h": 20,
-        "spacing": 0,
-        "columns": 8,
-        "chars": "0123456789-.:\u00b0%",
-        "color": "#FFFFFF",
-        "bg_color": "#252525",
-        "transparent_preview": false,
-        "align_x": "Center",
-        "align_y": "Center",
-        "baseline_align": true,
-        "bake_bg": false,
-        "border_style": "Dashed",
-        "smooth_preview": false,
-        "naming_mode": "Safe names",
-        "name_prefix": ""
-      }
-    },
-    {
-      "name": "light grey 12x20 22 tekstui",
-      "settings": {
-        "font_path": "C:\\Windows\\Fonts\\DejaVuSansMono.ttf",
-        "font_size": 22,
-        "cell_w": 12,
-        "cell_h": 20,
-        "spacing": 0,
-        "columns": 28,
-        "chars": "\u00a9 1982 SINCLAIR RESEARCH LTD",
-        "color": "#DADADA",
-        "bg_color": "#252525",
-        "transparent_preview": false,
-        "align_x": "Center",
-        "align_y": "Center",
-        "baseline_align": true,
-        "bake_bg": false,
-        "border_style": "Dashed",
-        "smooth_preview": false,
-        "naming_mode": "Safe names",
-        "name_prefix": ""
-      }
-    },
-    {
-      "name": "light grey 11x20 18",
-      "settings": {
-        "font_path": "C:\\Windows\\Fonts\\DejaVuSansMono.ttf",
-        "font_size": 18,
-        "cell_w": 11,
-        "cell_h": 20,
-        "spacing": 0,
-        "columns": 28,
-        "chars": "\u00a9 1982 SINCLAIR RESEARCH LTD",
-        "color": "#DADADA",
-        "bg_color": "#252525",
-        "transparent_preview": false,
-        "align_x": "Center",
-        "align_y": "Center",
-        "baseline_align": true,
-        "bake_bg": false,
-        "border_style": "Dashed",
-        "smooth_preview": false,
-        "naming_mode": "Safe names",
-        "name_prefix": ""
-      }
-    }
-  ]
+  "presets": []
 }
